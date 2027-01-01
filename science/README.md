@@ -35,3 +35,7 @@ An isotropic visibility above 1/√3 therefore helps for every allowed m. The we
 ## Proof route
 
 [From a branch bound to a physical encoder](spin-encoder.md) gives the argument. [Prior work](../references/README.md) identifies the tools used. The [finite checks](../verification/README.md) probe the model and its boundary cases.
+
+## When the center moves
+
+For [amplitude damping](damping.md) with no loss flag, a uniform delayed spin decision gains exactly above excitation survival 1/3. The proof uses three equal marginals below the threshold and a partially polarized encoder above it. The weighted formula on this page assumes a unital channel.

@@ -46,4 +46,14 @@ The first 11 steps connect the physical inputs with the mathematical question. T
 | M27 | How can one branch become physical? | Average sign changes to satisfy trace preservation. | [Attainment](../science/spin-encoder.md) |
 | M28 | How does the decoder use the product index? | Reverse the known sign of each twirled axis before scoring. | [Attainment](../science/spin-encoder.md) |
 | M29 | Why does noise have one uniform threshold? | Identify the constant diagonal and both endpoints. | [Model](../science/README.md) |
-| M30 | When does a hybrid matter? | Compare the weighted and uniform predictions for one channel. | [Model](../science/README.md) |
+| M30 | When does a hybrid matter? | Compare weighted and uniform predictions, then test why damping makes partial polarization useful. | [Model](../science/README.md) · [Damping](../science/damping.md) |
+
+## One filter, two decisions
+
+Read John Watrous, *The Theory of Quantum Information*, 2018 author manuscript, [§2.2.2 on representing channels](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf#page=20) and [§3.1.1 on binary decisions](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf#page=2). Use the Choi marginal to test whether **all** branches make an instrument. Apply the trace norm separately for each revealed spin axis. In a [joint chirality test](https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/science/amplitude-damping-frontier.md) the final difference operator instead acts on three qubits together.
+
+**Try four axes.** At survival 2/5 compare storing an unpolarized half-pair, tilting it to t = 6/11 and keeping only a classical record. Which strategy demonstrates an advantage?
+
+**Calculation.** With no tilt the three squared correlations sum to 24/25. At t = 6/11 they sum to 12/11 because the shift along z now contributes to the decision. Dividing the square roots by two gives biases 0.48990 and 0.52223. Classical storage gives 0.5. For success probabilities add one to each bias and divide by two. At survival 1/4 the [three-output argument](../science/damping.md#why-three-outputs-suffice-for-any-number-of-axes) rules out any gain, including from other encoders.
+
+[Run the check](../verification/README.md#damping)

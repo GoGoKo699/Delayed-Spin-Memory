@@ -8,6 +8,12 @@ The receiver also has unlimited classical records. A physical memory may help fo
 
 For m equally likely axes, twice the optimal success probability minus one is the larger of 1 and the noise matrix's Frobenius norm, divided by √m. This is a one-specimen benchmark with known unital noise. The receiver must answer on every trial.
 
+## Does the same memory help two different decisions?
+
+**With amplitude damping, the stored qubit helps uniform spin readout exactly above survival 1/3.** At survival 1/4 it cannot beat a classical record, yet [Quantum Chirality Receiver](https://github.com/GoGoKo699/Quantum-Chirality-Receiver) gains on an ordered triple at the same survival. That receiver can measure two later qubits with the memory. Here the later information is the name of a spin axis.
+
+The [proof and encoder](science/damping.md) use a three-output extension for the bound and adapt a weak filter from the chirality experiment for the construction. At survival 2/5 and four axes, the encoder raises the guessing bias from 0.5 to about 0.52223.
+
 ## Read and reproduce
 
 - [Model and result](science/README.md) · [From a branch bound to a physical encoder](science/spin-encoder.md)
@@ -19,6 +25,7 @@ From the repository root with Python 3.11 or later, run
 ```bash
 python -m pip install -r verification/requirements.txt
 python verification/check.py
+python verification/check_damping.py
 ```
 
 [Expected output and test boundaries](verification/README.md)
