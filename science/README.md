@@ -39,3 +39,7 @@ An isotropic visibility above 1/√3 therefore helps for every allowed m. The we
 ## When the center moves
 
 For [amplitude damping](damping.md) with no loss flag, a uniform delayed spin decision gains exactly above excitation survival 1/3. The proof uses three equal marginals below the threshold and a partially polarized encoder above it. The weighted formula on this page assumes a unital channel.
+
+## [How useful is any single-qubit memory channel?](affine-channel.md)
+
+A quadratic optimization on the Bloch ball gives the exact uniform delayed spin bias for every qubit channel, including the full amplitude-damping curve above survival one third.

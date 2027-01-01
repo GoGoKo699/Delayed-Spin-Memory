@@ -17,3 +17,6 @@ An unflagged amplitude-damping memory has a different rule. Uniform delayed spin
 - [Tests, expected output and limitations](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/main/verification/README.md)
 
 Use the proof for quantitative claims. Keep the model restrictions with the conclusion.
+
+How useful is any single-qubit memory channel?
+A quadratic optimization on the Bloch ball gives the exact uniform delayed spin bias for every qubit channel, including the full amplitude-damping curve above survival one third. See science/affine-channel.md for the assumptions and proof, learning/README.md for the intuition and verification/check_affine_channel.py for the finite check.

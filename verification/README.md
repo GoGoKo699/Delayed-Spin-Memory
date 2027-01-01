@@ -27,3 +27,7 @@ Four axes at 2/5 with all branches: plain 0.489897949, tilted 0.522232968
 ```
 
 The final digits can depend on the numerical library. Further checks cover the trigonometric frame at six finite sizes. The universal bound and the survival threshold require the proof.
+
+## How useful is any single-qubit memory channel?
+
+From the project root run `python3 verification/check_affine_channel.py` with assertions enabled. Expect `OK` on the final line. The [derivation](../science/affine-channel.md) explains the finite example and its limits.
