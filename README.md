@@ -14,6 +14,12 @@ For m equally likely axes, twice the optimal success probability minus one is th
 
 The [proof and encoder](science/damping.md) use a three-output extension for the bound and adapt a weak filter from the chirality experiment for the construction. At survival 2/5 and four axes, the encoder raises the guessing bias from 0.5 to about 0.52223.
 
+## How useful is any single-qubit memory channel?
+
+A quadratic optimization on the Bloch ball gives the exact uniform delayed spin bias for every qubit channel, including the full amplitude-damping curve above survival one third.
+
+[Derivation](science/affine-channel.md) · [Worked connection](learning/README.md) · [Finite check](verification/check_affine_channel.py)
+
 ## Read and reproduce
 
 - [Model and result](science/README.md) · [From a branch bound to a physical encoder](science/spin-encoder.md)

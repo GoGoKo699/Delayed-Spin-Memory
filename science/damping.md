@@ -2,7 +2,7 @@
 
 Keep the [one-specimen experiment](README.md) with m ≥ 4 irreducible anticommuting spin axes. The sign is fair. The axis is disclosed only after storage. The receiver may retain a classical record of any size and pass one qubit through a calibrated amplitude-damping channel. An excitation survives with probability η, between zero and one. There is no loss flag, environment access or quantum bypass. Every trial requires an answer.
 
-**With uniform axes the memory improves on classical storage exactly when η exceeds 1/3.** At and below that boundary the classical optimum holds even for unequal axis probabilities. Above it we give an attaining strategy for strict gain, leaving the optimal bias open in general.
+**With uniform axes the memory improves on classical storage exactly when η exceeds 1/3.** At and below that boundary the classical optimum holds even for unequal axis probabilities. Above it the tilted strategy achieves strict gain. The [affine-channel proof](affine-channel.md) also establishes its optimality for uniform axes.
 
 This differs from [joint chirality readout](https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/science/amplitude-damping-frontier.md). That receiver gets two more quantum specimens and can measure them together with its memory. It gains at **every** positive survival. The distinction is already visible at η = 1/4.
 

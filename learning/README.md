@@ -57,3 +57,9 @@ Read John Watrous, *The Theory of Quantum Information*, 2018 author manuscript, 
 **Calculation.** With no tilt the three squared correlations sum to 24/25. At t = 6/11 they sum to 12/11 because the shift along z now contributes to the decision. Dividing the square roots by two gives biases 0.48990 and 0.52223. Classical storage gives 0.5. For success probabilities add one to each bias and divide by two. At survival 1/4 the [three-output argument](../science/damping.md#why-three-outputs-suffice-for-any-number-of-axes) rules out any gain, including from other encoders.
 
 [Run the check](../verification/README.md#damping)
+
+## How useful is any single-qubit memory channel?
+
+Track the center of the output Bloch ellipsoid as well as its three radii. The center enters the dual constraint, so copying the unital calculation would miss a degree of freedom.
+
+[Follow the argument](../science/affine-channel.md) · [Check the example](../verification/check_affine_channel.py)
