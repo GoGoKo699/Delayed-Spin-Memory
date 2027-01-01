@@ -1,0 +1,16 @@
+# One noisy qubit and a late measurement choice
+
+> One qubit with unital noise improves uniform delayed readout of an irreducible family of at least four anticommuting spin axes exactly when the Bloch matrix has Frobenius norm above one.
+
+For m equally likely axes, twice the optimal success probability minus one is the larger of 1 and the noise matrix's Frobenius norm, divided by √m. This is a one-specimen benchmark with known unital noise. The receiver must answer on every trial.
+
+## Reading routes
+- [Question and scope](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/main/README.md)
+- [Definitions, assumptions and statement](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/main/science/README.md)
+- [From a branch bound to a physical encoder](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/main/science/spin-encoder.md)
+- [Worked example](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/main/learning/tutorial.md)
+- [Thirty milestones and textbook sections](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/main/learning/README.md)
+- [Comparisons and attribution](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/main/references/README.md)
+- [Tests, expected output and limitations](https://github.com/GoGoKo699/Delayed-Spin-Memory/blob/main/verification/README.md)
+
+Use the proof for quantitative claims. Keep the model restrictions with the conclusion.
