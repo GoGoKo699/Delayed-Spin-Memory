@@ -11,3 +11,9 @@
 [Pauli-Learning-Memory-Thresholds](https://github.com/GoGoKo699/Pauli-Learning-Memory-Thresholds/tree/3db23786e51112814b41bf0dc06a515bd418cfeb). Estimating coefficients of an unknown channel over repeated calls has different access and a different cost from identifying one spin sign.
 
 These comparisons concern the stated models and results. They do not establish exhaustive priority. [Bibliography](references.bib) · [Source bridge](../learning/README.md)
+
+## Compatible outputs
+
+[Heinosaari and Miyadera](https://arxiv.org/abs/1608.01794) formulate channel compatibility through shared output marginals. [Lami, Khatri, Adesso and Wilde](https://arxiv.org/pdf/1904.02692#page=3) give the bosonic pure-loss extension threshold of 1/k for k outputs. Our [qubit proof](../science/damping.md) uses the vacuum and one excitation and shows why only three marginal systems suffice for any number of anticommuting axes.
+
+[Quantum Chirality Receiver](https://github.com/GoGoKo699/Quantum-Chirality-Receiver/blob/8cd7e0843992a8e6f542b32085315645a5871f05/science/memory-channels.md#amplitude-damping-rewards-a-weak-first-measurement) supplies the filter weights. The spin experiment realizes them with a virtual entangled pair and a later classical question.
